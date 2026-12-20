@@ -1,7 +1,3 @@
-name = "dreamly5-jiotv-epg"
-compatibility_date = "2024-12-30"
-pages_build_output_dir = "./dist"
-
 [[r2_buckets]]
 binding = "EPG_BUCKET"
 bucket_name = "dreamly5-epg-cache"
