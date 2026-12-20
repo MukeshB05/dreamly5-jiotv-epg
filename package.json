@@ -1,0 +1,26 @@
+{
+  "name": "dreamly5-jiotv-epg-cloudflare",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pages:dev": "npm run build && wrangler pages dev dist",
+    "deploy": "npm run build && wrangler pages deploy dist",
+    "deploy:updater": "wrangler deploy --config epg-cron/wrangler.toml",
+    "refresh:updater": "wrangler secret put CRON_SECRET --config epg-cron/wrangler.toml"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241230.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5",
+    "wrangler": "^3.99.0"
+  }
+}
