@@ -1,0 +1,13 @@
+name = "dreamly5-epg-daily-updater"
+main = "index.js"
+compatibility_date = "2026-12-20"
+
+[triggers]
+crons = ["30 2 * * *"]
+
+[vars]
+EPG_SOURCE_URL = "https://avkb.short.gy/jioepg.xml.gz"
+
+[[r2_buckets]]
+binding = "EPG_BUCKET"
+bucket_name = "dreamly5-epg-cache"
